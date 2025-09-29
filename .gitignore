@@ -3,7 +3,7 @@ react-frontend/node_modules/
 react-frontend/dist/
 react-frontend/.vite/
 react-frontend/build/
-
+*.exe
 # Java / backend
 handcricket/target/
 *.class
