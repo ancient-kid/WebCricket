@@ -1,0 +1,25 @@
+# Node / frontend
+react-frontend/node_modules/
+react-frontend/dist/
+react-frontend/.vite/
+react-frontend/build/
+
+# Java / backend
+handcricket/target/
+*.class
+
+# Python
+python_cv_service/__pycache__/
+python_cv_service/venv/
+
+# H2 DB files
+handcricket/data/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
